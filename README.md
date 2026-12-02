@@ -29,7 +29,7 @@ TODO:
 dotnet add package KS.Fiks.ASiC-E
 ```
 
-Requires **.NET 8** or **.NET Standard 2.0 / 2.1**.
+Targets **.NET 10** and **.NET Standard 2.0 / 2.1**, so it also runs on .NET 8 and .NET Framework 4.6.2 or later.
 
 ## Local development
 
